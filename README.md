@@ -64,41 +64,85 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Icons
+Iconfinder provides a searchable library of over 2 million high-quality icons and illustrations, offering various formats and sizes for designers and developers. The API enables programmatic access to search, retrieve, and download icons, supporting filters such as categories, styles, and licensing. It is now hosted under the Magnific platform after a recent acquisition, with documentation available at docs.magnific.com.
 
-**Areas:** Public APIs · Icons · Design
+**Areas:** Public APIs · Icons · Design · Search · Download · Illustration
 
 ## Iconfinder on APIs.io
 
 Everything profiled for Iconfinder is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/iconfinder/](https://apis.io/providers/iconfinder/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (2)
 
 - [Iconfinder](https://apis.io/apis/iconfinder/iconfinder/) — Icons
+- [Iconfinder API](https://apis.io/apis/iconfinder/iconfinder-api/) — Iconfinder API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-19); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Iconfinder Webhooks](https://apis.io/asyncapis/iconfinder/iconfinder-webhooks/)
+
+#### JSON Schema (5)
+
+The data models the API reads and writes.
+
+- [GetV2CreditPricesResponse](https://apis.io/schemas/iconfinder/iconfinder-get-v2-credit-prices-response/)
+- [PostV2FlowsFlowidRunResponse](https://apis.io/schemas/iconfinder/iconfinder-post-v2-flows-flowid-run-response/)
+- [PostV2ImagesUpscaleRequest](https://apis.io/schemas/iconfinder/iconfinder-post-v2-images-upscale-request/)
+- [PostV2VideosGenerateModelResponse](https://apis.io/schemas/iconfinder/iconfinder-post-v2-videos-generate-model-response/)
+- [PostV2VideosMoveResponse](https://apis.io/schemas/iconfinder/iconfinder-post-v2-videos-move-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Iconfinder Context](https://apis.io/jsonld/iconfinder/iconfinder-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Iconfinder API Rules](https://apis.io/rules/iconfinder/iconfinder-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Iconfinder Authentication](https://apis.io/security/iconfinder/iconfinder-authentication/)
 - [Iconfinder Domain Security](https://apis.io/security/iconfinder/iconfinder-domain-security/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Iconfinder Rate Limits](https://apis.io/rate-limits/iconfinder/iconfinder-rate-limits/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://developer.iconfinder.com)
+- [Website](https://docs.magnific.com)
+- [Documentation](https://docs.magnific.com/)
+- [Getting started](https://docs.magnific.com/quickstart)
+- [API reference](https://docs.magnific.com/introduction)
+- [Pricing](https://docs.magnific.com/pricing)
+- [Support](https://support.magnific.com/hc/es)
+- [Changelog](https://docs.magnific.com/changelog/2026)
+- [Terms of service](https://www.magnific.com/legal/terms-of-use)
+- [Privacy policy](https://www.magnific.com/legal/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 3.3** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 1.7** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 46.4 |
+| Discoverability | 39.3 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
@@ -128,8 +172,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/iconfinder/](https://apis.io/providers/iconfinder/).
 
